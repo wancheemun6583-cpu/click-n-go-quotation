@@ -29,6 +29,14 @@ export interface Quote {
 }
 
 
+export interface Product {
+  id: string;
+  name: string;
+  price: number;
+  unit: string;
+  createdAt: string;
+}
+
 export const statusColors: Record<QuoteStatus, string> = {
   Draft: "bg-slate-700 text-slate-300",
   Sent: "bg-blue-900 text-blue-300",
